@@ -47,6 +47,16 @@ I build Large Language Model (LLM) systems that solve real problems, run them on
 
 ## Featured projects
 
+<table>
+<tr>
+<td align="center" width="33%"><a href="https://github.com/fares-jebali/tandhim"><img src="assets/tandhim.gif" alt="tandhim demo: today screen, timetable, to-do list and projects" width="100%"></a><br><b>tandhim</b></td>
+<td align="center" width="33%"><a href="https://github.com/fares-jebali/table-to-till"><img src="assets/table-to-till.gif" alt="table-to-till demo: a customer orders from the QR menu and a waiter confirms in the staff app" width="100%"></a><br><b>table-to-till</b></td>
+<td align="center" width="33%"><a href="https://github.com/idrissrb/job-search-portal"><img src="assets/job-search-portal.gif" alt="job-search-portal demo: search, domain filter and statistics page" width="100%"></a><br><b>job-search-portal</b></td>
+</tr>
+</table>
+
+<sub>The tandhim and table-to-till demos use fictional data.</sub>
+
 | Project | What it shows | Stack |
 |---|---|---|
 | **[tandhim](https://github.com/fares-jebali/tandhim)** | Self-hosted LLM pipeline that reads my class's Messenger chat (70+ students, in Tunisian Darija), emails, Classroom and Drive, and turns them into one to-do list; dates are computed by code, not by the model. **95% precision on 32 hand-labelled cases (21 real conversations)**, 233 unit tests, in daily use | TypeScript · Next.js · SQLite · Gemini · Docker |
